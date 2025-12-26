@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Portfolio</title>
+  <link rel="icon" href="image/images.png" type="image/png">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: linear-gradient(135deg, #c5eaf5, #8856e6);
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #3a65dc, #738686);
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 28px;
+      background: #fff;
+      color: #2563eb;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e0f2fe;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 60px 40px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #0f172a;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* ===== ABOUT ===== */
+    .about p {
+      text-align: center;
+      font-size: 16px;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      font-weight: 500;
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .project h3 {
+      margin-bottom: 8px;
+      color: #2563eb;
+    }
+
+    /* ===== CONTACT ===== */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #c5eaf5, #8856e6);
+      color: #fff;
+      font-size: 14px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+ 
+    <h1>My Portfolio</h1>
+    
+    <nav>
+      <a href="skil.html">Skills</a>
+      <a href="PRO.html">Projects</a>
+      <a href="cont.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+  <div>
+    <h2>Hello, I'm <span style="color:#d4d863b7;">Vishnu</span></h2>
+    <p>Aspiring Web Developer | Student</p>
+
+    <!-- Link to About section -->
+    <a href="#about" class="btn">About Me</a>
+  </div>
+</section>
+
+<style>html {
+  scroll-behavior: smooth;
+}
+</style>
+  <!-- ABOUT -->
+  <section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="container about">
+    <p>
+      I am a motivated and hardworking student who is interested in learning computer technology and web development. 
+      I enjoy understanding how websites are created using simple languages like HTML and CSS. I am continuously 
+      improving my skills by practicing basic programming concepts and building small projects. I like solving problems, 
+      learning new tools, and gaining practical knowledge that will help me in my future career. I believe in learning
+      step by step and growing through consistent effort. My goal is to become a skilled developer and contribute positively 
+      to an organization by using my technical knowledge and dedication.
+    </p>
+  </div>
+</section>
+
+
+  <!-- SKILLS -->
+  
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Vishnu | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function submitForm() {
+      alert('Message sent successfully!');
+      return false;
+    }
+  </script>
+
+</body>
+</html>
